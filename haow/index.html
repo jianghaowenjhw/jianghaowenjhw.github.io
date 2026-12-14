@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haow · 工具与备忘</title>
+  <style>
+    :root {
+      --bg: #f6f8f5;
+      --surface: #ffffff;
+      --border: #dfe5dc;
+      --fg: #1f2421;
+      --muted: #66706a;
+      --accent: #3d6b4f;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #181a18;
+        --surface: #212421;
+        --border: #313631;
+        --fg: #e7e5df;
+        --muted: #989b93;
+        --accent: #8ab89a;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem 5rem;
+    }
+
+    .back {
+      display: inline-block;
+      margin-bottom: 2.25rem;
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+
+    .back:hover {
+      color: var(--accent);
+    }
+
+    header {
+      margin-bottom: 2.5rem;
+    }
+
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.4rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .card {
+      display: block;
+      padding: 1.1rem 1.25rem;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 0.25rem;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="../">← 姜皓文</a>
+    <header>
+      <h1>Haow</h1>
+      <p class="subtitle">自用工具、主题与环境备忘</p>
+    </header>
+    <section class="list" aria-label="工具与项目">
+      <a class="card" href="https://github.com/jianghaowenjhw/typora-theme-haow" target="_blank" rel="noopener noreferrer">
+        <div class="card-title">typora-theme-haow</div>
+        <div class="card-desc">面向学术与长文阅读的 Typora 双色主题（豆沙绿浅色 / 松烟暖暗色，多屏适配）</div>
+      </a>
+      <a class="card" href="https://gitee.com/abgox/InputTip" target="_blank" rel="noopener noreferrer">
+        <div class="card-title">InputTip</div>
+        <div class="card-desc">规则驱动的输入法状态管理器</div>
+      </a>
+    </section>
+  </main>
+</body>
+</html>
